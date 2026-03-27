@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/statA"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/neonbg4">
+
+    <TextView
+        android:id="@+id/mainStat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/syncopate_bold"
+        android:gravity="center"
+        android:text="Stat Figues"
+        android:textColor="@color/white"
+        android:textSize="30dp"
+        android:layout_margin="10dp"
+        android:padding="40dp"/>
+
+    <TextView
+        android:id="@+id/divider1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="___________________________________"
+        android:paddingBottom="10dp"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/hardstat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Best Challege: 0.0 sec"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:layout_margin="10dp"
+        android:padding="10dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/midstat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Best Moderate: 0.0 sec"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:layout_margin="10dp"
+        android:padding="10dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/easystat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Best Casual: 0.0 sec"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:layout_margin="10dp"
+        android:padding="10dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/divider2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="___________________________________"
+        android:paddingBottom="10dp"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/totalflip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total flips: 0 "
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:layout_margin="10dp"
+        android:padding="10dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/matchflip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Match Flips: 0"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:layout_margin="10dp"
+        android:padding="10dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/wrongflip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wrong Flips: 0"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:layout_margin="10dp"
+        android:padding="10dp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/divider3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="___________________________________"
+        android:paddingBottom="10dp"
+        android:textColor="@color/white"
+        android:textSize="20dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/gamesign"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FLIP - x"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:fontFamily="@font/syncopate_bold"
+        android:layout_margin="10dp"
+        android:paddingTop="50dp"
+        android:gravity="center"/>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/</item>
+        <item>@font/bebas_neue</item>
+        <item>@font/caveat_semibold</item>
+        <item>@font/comfortaa_semibold</item>
+        <item>@font/quicksand_semibold</item>
+        <item>@font/syncopate_bold</item>
+    </array>
+</resources>

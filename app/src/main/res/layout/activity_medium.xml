@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/neonbg4"
+    android:id="@+id/mediumA">
+
+
+    <TextView
+        android:id="@+id/time"
+        android:layout_width="match_parent"
+        android:layout_height="185dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:gravity="center"
+        android:text="Let's Go Mid"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="30dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="4"
+        android:padding="16dp"
+        android:paddingTop="40dp"
+        android:paddingBottom="30dp"
+        android:rowCount="4">
+
+
+        <ImageButton
+            android:id="@+id/mb1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb3"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb4"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb5"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb6"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb7"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb8"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb9"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb10"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb11"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb12"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb13"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb14"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb15"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+        <ImageButton
+            android:id="@+id/mb16"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:background="@color/black"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/cb3" />
+
+
+    </GridLayout>
+
+
+</LinearLayout>

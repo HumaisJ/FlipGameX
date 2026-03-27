@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/neonbg4"
+    android:id="@+id/hardA">
+
+
+    <TextView
+        android:id="@+id/time"
+        android:layout_width="match_parent"
+        android:layout_height="117dp"
+        android:fontFamily="@font/syncopate_bold"
+        android:gravity="center"
+        android:text="Let's Go Hard"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="30dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:paddingTop="40dp"
+        android:padding="16dp">
+
+
+        <ImageButton
+            android:id="@+id/hb1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb3"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb4"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb5"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb6"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb7"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb8"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb9"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb10"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb11"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb12"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb13"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb14"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb15"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb16"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb17"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb18"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/hb19"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+
+        <ImageButton
+            android:id="@+id/hb20"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            app:srcCompat="@drawable/cb3"
+            android:scaleType="centerCrop"
+            android:background="@color/black"/>
+
+
+    </GridLayout>
+
+
+
+
+</LinearLayout>
